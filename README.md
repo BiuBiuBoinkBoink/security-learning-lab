@@ -1,17 +1,31 @@
 # security-learning-lab
 
-Hands-on demos from working through security/pentesting concepts, using
-aw-junaid/Hacking-Tools as a jumping-off point for what to learn next.
+[![CI](https://github.com/BiuBiuBoinkBoink/security-learning-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/BiuBiuBoinkBoink/security-learning-lab/actions/workflows/ci.yml)
 
-## Contents
+Hands-on, runnable demos from working through security and pentesting concepts.
+Each lab builds a thing, breaks it, and then fixes it, with a write-up explaining why.
+I used [aw-junaid/Hacking-Tools](https://github.com/aw-junaid/Hacking-Tools) as a
+jumping-off point for what to learn next.
 
-- `symmetric_demo.py` -- AES-256 vs 3DES vs Blowfish encrypt/decrypt round
-  trip, plus a demo showing what happens when you decrypt CBC-mode
-  ciphertext with the wrong IV (only the first block breaks).
+## Labs
 
-Run with:
+| # | Lab | What it shows |
+|---|---|---|
+| 01 | [Symmetric ciphers](labs/01-symmetric-ciphers/) | AES vs 3DES vs Blowfish; why a wrong CBC IV breaks only the first block |
+| 02 | [CBC padding oracle attack](labs/02-cbc-padding-oracle/) | Decrypting AES-CBC with **no key** from a one-bit padding leak, and how AES-GCM stops it |
+
+## Quick start
 
 ```
-pip install pycryptodome
-python symmetric_demo.py
+pip install -r requirements-dev.txt
+python labs/02-cbc-padding-oracle/padding_oracle.py
+pytest
 ```
+
+Every lab runs offline against local, in-process targets. CI lints with ruff, runs
+the test suite on Python 3.10–3.13 and runs every lab end to end.
+
+## Disclaimer
+
+For education only. Every attack here targets code in this repo. Don't point these
+techniques at systems you don't own or have written permission to test.
