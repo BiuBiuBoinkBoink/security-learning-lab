@@ -16,6 +16,7 @@ jumping-off point for what to learn next.
 | 03 | [Exposed LLM API](labs/03-exposed-llm-api/) | Looting an unauthenticated self-hosted LLM server (models, free compute, leaked system prompt), and hardening it |
 | 04 | [Prompt injection](labs/04-prompt-injection/) | Hijacking a tool-calling agent with instructions hidden in fetched content, and two defense layers that stop it |
 | 05 | [JWT attacks](labs/05-jwt-attacks/) | Forging admin tokens via `alg:none` and weak-secret cracking, and the server-side checks that stop both |
+| 06 | [ICS network segmentation](labs/06-network-segmentation/) | An attacker pivoting from an office PC to a water-plant PLC, and the Purdue-zone segmentation that stops it |
 
 ## Quick start
 
