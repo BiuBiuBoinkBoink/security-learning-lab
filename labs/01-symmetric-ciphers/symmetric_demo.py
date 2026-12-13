@@ -7,6 +7,7 @@ compare key size, block size, and speed side by side.
 """
 
 import time
+
 from Crypto.Cipher import AES, DES3, Blowfish
 from Crypto.Random import get_random_bytes
 from Crypto.Util.Padding import pad, unpad
@@ -39,6 +40,7 @@ def run_cipher(name, cipher_module, key_size, block_size):
     print(f"round-trip ok: {ok}")
     print(f"encrypt time: {(t1 - t0) * 1e6:.1f} us   decrypt time: {(t2 - t1) * 1e6:.1f} us")
     print()
+    return ok
 
 
 def run_wrong_iv_demo():
