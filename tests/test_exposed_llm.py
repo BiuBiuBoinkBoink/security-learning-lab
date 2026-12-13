@@ -1,4 +1,5 @@
 import pytest
+
 from attacker import run_campaign
 from server import (
     CONFIDENTIAL_SYSTEM_PROMPT,

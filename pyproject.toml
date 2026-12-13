@@ -9,4 +9,4 @@ target-version = "py310"
 select = ["E", "F", "W", "I", "B", "UP"]
 
 [tool.ruff.lint.isort]
-known-first-party = ["symmetric_demo", "padding_oracle"]
+known-first-party = ["symmetric_demo", "padding_oracle", "server", "attacker", "agent", "jwt_lib", "auth_server", "jwt_attacker"]
