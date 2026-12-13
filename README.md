@@ -14,6 +14,7 @@ jumping-off point for what to learn next.
 | 01 | [Symmetric ciphers](labs/01-symmetric-ciphers/) | AES vs 3DES vs Blowfish; why a wrong CBC IV breaks only the first block |
 | 02 | [CBC padding oracle attack](labs/02-cbc-padding-oracle/) | Decrypting AES-CBC with **no key** from a one-bit padding leak, and how AES-GCM stops it |
 | 03 | [Exposed LLM API](labs/03-exposed-llm-api/) | Looting an unauthenticated self-hosted LLM server (models, free compute, leaked system prompt), and hardening it |
+| 04 | [Prompt injection](labs/04-prompt-injection/) | Hijacking a tool-calling agent with instructions hidden in fetched content, and two defense layers that stop it |
 
 ## Quick start
 
