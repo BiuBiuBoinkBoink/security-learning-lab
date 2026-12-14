@@ -17,6 +17,7 @@ jumping-off point for what to learn next.
 | 04 | [Prompt injection](labs/04-prompt-injection/) | Hijacking a tool-calling agent with instructions hidden in fetched content, and two defense layers that stop it |
 | 05 | [JWT attacks](labs/05-jwt-attacks/) | Forging admin tokens via `alg:none` and weak-secret cracking, and the server-side checks that stop both |
 | 06 | [ICS network segmentation](labs/06-network-segmentation/) | An attacker pivoting from an office PC to a water-plant PLC, and the Purdue-zone segmentation that stops it |
+| 07 | [SQL injection](labs/07-sql-injection/) | Auth bypass and UNION-based data theft via string-built SQL, and the parameterized queries that stop both |
 
 ## Quick start
 
